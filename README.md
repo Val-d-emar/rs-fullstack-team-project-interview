@@ -6,8 +6,8 @@
 
 ## Ссылки
 
-- Деплой на Vercel: https://rs-fullstack-team-projec-git-20af5f-vladimirs-projects-0aed3f32.vercel.app/
-- Доска задач: https://github.com/users/Val-d-emar/projects/7
+- Деплой на Vercel: [https://rs-fullstack-team-project-interview.vercel.app](https://rs-fullstack-team-project-interview.vercel.app)
+- Доска задач: [https://github.com/users/Val-d-emar/projects/7](https://github.com/users/Val-d-emar/projects/7)
 
 ## Экраны
 
